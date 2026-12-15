@@ -1,0 +1,54 @@
+# ---------------- Python ----------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.venv/
+venv/
+env/
+ENV/
+
+# -------- Distribución (PyInstaller) --------
+# gvba.spec NO se ignora: es configuración de build y se versiona.
+build/
+dist/
+
+# ---------------- Seguridad ----------------
+# Nunca secretos (el propio `gvba create-project` genera .env).
+.env
+.env.*
+!.env.example
+~$*
+
+# --- Proyectos GVBA de prueba dentro del repo ---
+# (los proyectos reales usan su propio .gitignore generado;
+#  aquí solo evitamos artefactos de demos locales)
+.gvba/
+logs/
+backups/
+
+# ---------------- IDE / editor ----------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---------------- Sistema ----------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# ------- Entorno local del agente -------
+# (plan histórico y estado de OpenCode: no es material del proyecto)
+.opencode/

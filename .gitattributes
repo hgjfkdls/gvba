@@ -1,0 +1,19 @@
+# Normalización de fin de línea: el repositorio se almacena en LF.
+* text=auto eol=lf
+
+# Scripts y specs de Windows se trabajan en CRLF (convención de PowerShell).
+*.ps1 text eol=crlf
+*.spec text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binarios: nunca se normalizan.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.zip binary
+*.exe binary
+*.dll binary
+*.pyd binary
